@@ -1,44 +1,50 @@
 # Godot MCP Server
 
-Servidor MCP para análise, lint e automação de projetos Godot (GDScript, .tscn, etc).
+MCP server for analysis, linting, and automation of Godot projects (GDScript, .tscn, etc).
 
 
-## Pré-requisitos
 
-- Python 3.8 ou superior ([Download Python](https://www.python.org/downloads/))
-- Pip (geralmente já incluso no Python)
-- fastmcp (instalado via requirements.txt)
+## Prerequisites
 
-## Instalação e uso
+- Python 3.8 or higher ([Download Python](https://www.python.org/downloads/))
+- Pip (usually included with Python)
+- fastmcp (installed via requirements.txt)
 
-1. Clone este repositório ou copie a pasta `mcp-server` para seu projeto Godot:
+
+## Installation and Usage
+
+1. Clone this repository or copy the `mcp-server` folder into your Godot project:
 	```bash
-	git clone <url-do-repositorio>  # ou copie a pasta manualmente
+	git clone <repository-url>  # or copy the folder manually
 	cd mcp-server
 	```
-2. Instale as dependências Python:
+2. Install Python dependencies:
 	```bash
 	pip install -r requirements.txt
 	```
-3. Inicie o servidor MCP:
+3. Start the MCP server:
 	```bash
 	python server.py
 	```
-4. Use as ferramentas expostas via API REST ou integre com uma extensão VS Code.
+4. Use the tools exposed via REST API or integrate with a VS Code extension.
 
-## Referências
+
+## References
 
 - [Python](https://www.python.org/)
-- [fastmcp](https://github.com/garaujo-edumobi/fastmcp) (framework para Model Context Protocol)
+- [fastmcp](https://github.com/garaujo-edumobi/fastmcp) (Model Context Protocol framework)
 - [Godot Engine](https://godotengine.org/)
 
-## Licença
-Este projeto está sob a GNU AGPLv3. Melhorias e modificações devem ser compartilhadas publicamente.
 
-## Contribuindo
-- Fork este repositório e envie Pull Requests.
-- Use Issues para sugestões e bugs.
-- Colabore via Discussions ou entre em contato para ser adicionado como colaborador.
+## License
+This project is licensed under the GNU AGPLv3. Improvements and modifications must be shared publicly.
 
-## Objetivo
-Facilitar automação, lint e análise de projetos Godot, promovendo colaboração aberta e evolução contínua.
+
+## Contributing
+- Fork this repository and submit Pull Requests.
+- Use Issues for suggestions and bug reports.
+- Collaborate via Discussions or contact us to be added as a contributor.
+
+
+## Purpose
+Facilitate automation, linting, and analysis of Godot projects, promoting open collaboration and continuous improvement.
